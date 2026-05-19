@@ -8,6 +8,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>potato</title>
 </svelte:head>
 
 <Neko nekoImage="oneko.gif" />
